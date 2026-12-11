@@ -1,0 +1,9 @@
+{
+    "version":  20261211124128,
+    "fichiers":  {
+                     "patcher.js":  "90d06b6b6d8e9ca2466a2228bd0d2edd990a3baead85d66fdb844f6a9d68fda7",
+                     "preload.js":  "2491572ead2d93de4cfb338936e62219975cdb2c8bfceb035dee17f8093dee8c",
+                     "renderer.css":  "e00fa36248a6b7f7db8e807ff418ba488ede7e84200059453d593f7f9a4e5697",
+                     "renderer.js":  "82aad940f024d0ddc8f9486540f52e35d8648ef621188f0ee7b26aeae48b107e"
+                 }
+}
